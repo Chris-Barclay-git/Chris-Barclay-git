@@ -1,20 +1,19 @@
-# Kia ora, I'm Chris
+# Kia ora, I'm Chris 🍇
 
-I'm a full stack developer in Hawke's Bay, New Zealand. I spent eight years making wine before retraining at Dev Academy Aotearoa, where I graduated in December 2026.
+Full stack developer in Hawke's Bay, New Zealand. Dev Academy Aotearoa graduate (December 2026), **available from January 2027**, open to remote work or relocating.
 
-I like building things people can actually use, working in small teams, and keeping calm when things get busy (six vintages will do that).
+## 🛤️ How I got here
+I spent about eight years in wine, including three vintages as a cellar hand at Te Mata Estate and one at Paringa Estate in Australia. In mid 2026 I started teaching myself with The Odin Project, then retrained at Dev Academy Aotearoa. Vintage taught me to stay calm under pressure, keep a team talking and get the job done.
 
-**Available from January 2027**, open to remote work or relocating.
+## 🔨 What I've built
+- **[Flow State](https://github.com/Koanga-2026/flow-state)**: my final group project, built by a team of three. I ran our kanban tickets and Git flow and built the CRUD features. [Try it live](https://flow-state-uo3k.onrender.com/)
+- **[Kiwi Watch](https://github.com/Chris-Barclay-git/Kiwi-Watch)**: a solo project, a preparedness dashboard for New Zealand that pulls weather, earthquakes, tides and emergency alerts into one place. It also narrows around 17,000 satellites down to the ones over New Zealand and shows when the ISS next passes overhead.
 
-## What I work with
+## 🧰 Tech I work with
+JavaScript, TypeScript, React, Node.js, Express, SQL (PostgreSQL, SQLite), Knex, REST APIs, Auth0, Tailwind, TanStack Query, React Router, Vitest, React Testing Library, Supertest, Git and GitHub, Vercel, Render
 
-React · TypeScript · JavaScript · Node.js · Express · SQL (PostgreSQL, SQLite) · Knex · Auth0 · Vitest · Git and GitHub
+## 🤝 How I work
+I like small teams, clear tickets and talking things through early. In the cellar I trained six to eight interns each vintage, so I'm comfortable explaining things and asking for help. I code alongside Claude Code and use it to review and understand my work, not just write it.
 
-## Projects
-
-- **[Flow State](https://github.com/Koanga-2026/flow-state)**: a calm focus timer with guided breathing breaks, built in a team of three as our Dev Academy final project. I built the CRUD features and looked after our Git flow. [Try it live](https://flow-state-uo3k.onrender.com/)
-- **[Kiwi Watch](https://github.com/Chris-Barclay-git/Kiwi-Watch)**: a preppers' control centre for New Zealand. One map with live weather warnings, earthquakes, volcanoes, planes, ships, tides and satellites. Solo project.
-
-## Find me
-
+## 📫 Say hello
 [LinkedIn](https://www.linkedin.com/in/chris-barclay-dev)
