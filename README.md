@@ -13,7 +13,7 @@ I spent about eight years in wine, including three vintages as a cellar hand at 
 JavaScript, TypeScript, React, Node.js, Express, SQL (PostgreSQL, SQLite), Knex, REST APIs, Auth0, Tailwind, TanStack Query, React Router, Vitest, React Testing Library, Supertest, Git and GitHub, Vercel, Render
 
 ## 🤝 How I work
-I like small teams, clear tickets and talking things through early. In the cellar I trained six to eight interns each vintage, so I'm comfortable explaining things and asking for help. I code alongside Claude Code and use it to review and understand my work, not just write it.
+I like small teams, clear tickets and talking things through early. In the cellar I trained six to eight interns each vintage, so I'm comfortable explaining things and asking for help. I code alongside Claude Code day to day.
 
 ## 📫 Say hello
 [LinkedIn](https://www.linkedin.com/in/chris-barclay-dev)
