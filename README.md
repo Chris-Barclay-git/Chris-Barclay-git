@@ -7,7 +7,7 @@ I spent about eight years in wine, including three vintages as a cellar hand at 
 
 ## 💻 What I've built
 - **[Flow State](https://github.com/Chris-Barclay-git/flow-state)**: my final group project, built by a team of three. I ran our kanban tickets and Git flow and built the CRUD features. [Try it live](https://flow-state-uo3k.onrender.com/)
-- **[Kiwi Watch](https://github.com/Chris-Barclay-git/Kiwi-Watch)**: a solo project, a preparedness dashboard for New Zealand that pulls weather, earthquakes, tides and emergency alerts into one place. It also narrows around 17,000 satellites down to the ones over New Zealand and shows when the ISS next passes overhead.
+- **[Kiwi Watch](https://github.com/Chris-Barclay-git/Kiwi-Watch)**: a solo project, a preparedness dashboard for New Zealand that pulls weather, earthquakes, tides and emergency alerts into one place. It also narrows around 17,000 satellites down to the ones over New Zealand and shows when the ISS next passes overhead. [Try it live](https://kiwi-watch.vercel.app/)
 
 ## ⚙️ Tech I work with
 JavaScript, TypeScript, React, Node.js, Express, SQL (PostgreSQL, SQLite), Knex, REST APIs, Auth0, Tailwind, TanStack Query, React Router, Vitest, React Testing Library, Supertest, Git and GitHub, Vercel, Render
