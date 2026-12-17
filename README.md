@@ -6,7 +6,7 @@ Full stack developer in Hawke's Bay, New Zealand. Dev Academy Aotearoa graduate 
 I spent about eight years in wine, including three vintages as a cellar hand at Te Mata Estate and one at Paringa Estate in Australia. In mid 2026 I started teaching myself with The Odin Project, then retrained at Dev Academy Aotearoa. Vintage taught me to stay calm under pressure, keep a team talking and get the job done.
 
 ## 💻 What I've built
-- **[Flow State](https://github.com/Chris-Barclay-git/flow-state)**: my final group project, built by a team of three. I ran our kanban tickets and Git flow and built the CRUD features. [Try it live](https://flow-state-uo3k.onrender.com/)
+- **[Flow State](https://github.com/Chris-Barclay-git/flow-state)**: my final group project, built by a team of three. I ran our kanban tickets and Git flow and built the CRUD features. [Try it live](https://flowstate-calm.vercel.app/)
 - **[Kiwi Watch](https://github.com/Chris-Barclay-git/Kiwi-Watch)**: a solo project, a preparedness dashboard for New Zealand that pulls weather, earthquakes, tides and emergency alerts into one place. It also narrows around 17,000 satellites down to the ones over New Zealand and shows when the ISS next passes overhead. [Try it live](https://kiwi-watch.vercel.app/)
 
 ## ⚙️ Tech I work with
